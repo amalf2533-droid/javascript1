@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="test()">click me</button>
+    <p id="mypara">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veniam
+         magnam debitis provident totam. Iste, esse, alias reiciendis,
+          quasi modi eligendi molestiae nobis nam sapiente repellendus
+           ex ratione ipsa? Inventore, veniam!</p>
+           <button onclick="change()">change my content</button>
+    <script>
+    const test=()=>alert("button clicked")
+  let para=document.getElementById("mypara")
+  //to store mypara
+  let change=()=>para.textContent="content changed"
+    </script>
+</body>
+</html>

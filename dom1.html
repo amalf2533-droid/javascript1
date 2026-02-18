@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dom manipulation</title>
+</head>
+<body>
+    <h1 id="myh1">JS is awesome</h1>
+     <script>
+        let ele=document.getElementById("myh1")
+        console.log(ele);
+        console.log(ele.textContent);
+        //update content
+        ele.textContent="changed from js"
+        //update content with tags 
+        ele.innerHTML="<u>changed from js<u>"
+    </script>
+</body>
+</html>

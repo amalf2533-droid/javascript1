@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Dom manipulation</title>
+</head>
+<body>
+    <h1 id="myh1">JS is awesome</h1>
+     <script>
+        let ele=document.getElementById("myh1")
+        //const changeContent=(newContent)=>
+        //ele.textContent=newContent
+        //easy method
+        function changeContent(newcontent)
+        {
+            ele.textContent=newcontent
+        }
+        function changecolor(newcolor)
+        {
+            ele.style.color=newcolor
+        }
+        function setUnderline(status)
+        {
+            if(status)
+        {
+            ele.style.textDecoration="underline"
+        }
+        else{
+            ele.style.textDecoration="none"
+        }
+    }
+    </script>
+</body>
+</html>
